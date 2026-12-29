@@ -1,0 +1,4 @@
+white: warm led
+red: cool led
+yellow: ground
+blue: power/vcc (5V)
